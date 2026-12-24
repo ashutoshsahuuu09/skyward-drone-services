@@ -92,15 +92,6 @@ The root `.env` is shared by Vite and Spring Boot and is intentionally git-ignor
 Copy-Item .env.example .env
 ```
 
-Default local settings:
-
-```dotenv
-MONGODB_URI=mongodb://localhost:27017/skyward
-PORT=8080
-APP_FRONTEND_ORIGIN=http://localhost:5173
-VITE_API_BASE_URL=http://localhost:8080/api
-```
-
 `MONGODB_URI` selects the database, `PORT` sets the API port, `APP_FRONTEND_ORIGIN` sets the allowed browser origin, and `VITE_API_BASE_URL` sets the API base URL used by React. Only variables prefixed with `VITE_` are exposed to browser code; do not put credentials in `VITE_` variables. Keep real credentials in your local `.env`, never in `.env.example` or committed code.
 
 ### Start services

@@ -86,13 +86,7 @@ sequenceDiagram
 
 ### Configure environment
 
-The root `.env` is shared by Vite and Spring Boot and is intentionally git-ignored. For a fresh checkout:
-
-```powershell
-Copy-Item .env.example .env
-```
-
-`MONGODB_URI` selects the database, `PORT` sets the API port, `APP_FRONTEND_ORIGIN` sets the allowed browser origin, and `VITE_API_BASE_URL` sets the API base URL used by React. Only variables prefixed with `VITE_` are exposed to browser code; do not put credentials in `VITE_` variables. Keep real credentials in your local `.env`, never in `.env.example` or committed code.
+The root `.env` is shared by Vite and Spring Boot and is intentionally git-ignored. Create it locally and configure `MONGODB_URI`, `PORT`, `APP_FRONTEND_ORIGIN`, and `VITE_API_BASE_URL`. `MONGODB_URI` selects the database, `PORT` sets the API port, `APP_FRONTEND_ORIGIN` sets the allowed browser origin, and `VITE_API_BASE_URL` sets the API base URL used by React. Only variables prefixed with `VITE_` are exposed to browser code; do not put credentials in `VITE_` variables. Keep real credentials in your local `.env`, never in committed code.
 
 ### Start services
 
@@ -149,7 +143,7 @@ Example `POST /api/bookings` body:
 │   └── src/main/java/     # Spring Boot API, Mongo documents and repositories
 ├── frontend/
 │   └── src/               # React app and responsive styles
-├── .env.example           # Safe local-development defaults
+├── .gitignore
 └── README.md
 ```
 

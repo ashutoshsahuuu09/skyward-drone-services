@@ -6,3 +6,4 @@ backend/target/
 .vscode/
 .github/
 *.iml
+.env.example
